@@ -1,5 +1,9 @@
 {
   "name": "githunter-microservice",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "githunter-frontend"
+  ]
 }
